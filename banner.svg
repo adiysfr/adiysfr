@@ -56,7 +56,7 @@
 
     <g class="fade">
       <text x="600" y="132" font-size="54" font-weight="700" fill="url(#txt)" text-anchor="middle" filter="url(#glow)">Adi Yusuf Ramadhan</text>
-      <text x="600" y="178" font-size="20" fill="#c9d1d9" text-anchor="middle">&gt; Fullstack &amp; Backend Developer<tspan class="blink" fill="#00f7ff">_</tspan></text>
+      <text x="600" y="178" font-size="20" fill="#c9d1d9" text-anchor="middle">&gt; Fullstack &amp; Backend Developer / Frontend Developer<tspan class="blink" fill="#00f7ff">_</tspan></text>
     </g>
 
     <!-- bottom line -->
