@@ -19,7 +19,7 @@
 
 ```ts
 const adi = {
-  role: "Fullstack / Backend Developer",
+  role: "Fullstack / Backend Developer / Frontend Developer",
   location: "Indonesia 🇮🇩 — WFA mode",
   focus: ["Web Apps", "Mobile Apps", "Automation", "AI Integration"],
   currentlyBuilding: "tools for Indonesian users 🚀",
